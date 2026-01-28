@@ -50,7 +50,7 @@ def main():
     print("AI Research Paper Assistant - Verification")
     print("=" * 80)
     
-    base_dir = Path("/home/runner/work/AI-Research-Paper-Assistant-RAG-Agent-/AI-Research-Paper-Assistant-RAG-Agent-")
+    base_dir = Path(__file__).parent.absolute()
     os.chdir(base_dir)
     
     all_checks_passed = True

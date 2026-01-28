@@ -6,8 +6,6 @@ from typing import Optional
 
 from llama_index.core import Settings, PromptTemplate
 from llama_index.llms.huggingface import HuggingFaceLLM
-from llama_index.core.query_engine import RetrieverQueryEngine
-from llama_index.core.retrievers import VectorIndexRetriever
 
 
 class LLMManager:
@@ -56,6 +54,11 @@ Summary: """
         Args:
             model_name: Name of the HuggingFace model
             device: Device to run the model on ('cpu' or 'cuda')
+            
+        Note:
+            This class modifies the global LlamaIndex Settings.llm.
+            If multiple LLM instances are needed, consider managing this
+            in separate processes or manually controlling the global settings.
         """
         print(f"Loading LLM model: {model_name}")
         
@@ -104,12 +107,6 @@ Summary: """
         
         # Create custom prompt template
         qa_prompt = PromptTemplate(prompt_text)
-        
-        # Create retriever
-        retriever = VectorIndexRetriever(
-            index=index,
-            similarity_top_k=similarity_top_k
-        )
         
         # Create query engine with custom prompt
         query_engine = index.as_query_engine(

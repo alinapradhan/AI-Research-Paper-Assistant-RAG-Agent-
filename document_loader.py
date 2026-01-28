@@ -45,6 +45,11 @@ class PaperLoader:
         for page in reader.pages:
             text += page.extract_text() + "\n"
         
+        # Validate extracted text
+        if not text.strip():
+            raise ValueError(f"No text could be extracted from PDF: {pdf_path}. "
+                           "The file may be an image-only PDF or corrupted.")
+        
         # Create document with metadata
         doc = Document(
             text=text,
@@ -92,13 +97,21 @@ class PaperLoader:
         Returns:
             Path to the uploaded file in papers directory
         """
-        source_path = Path(source_path)
+        source_path = Path(source_path).resolve()
         
         if not source_path.exists():
             raise FileNotFoundError(f"Source file not found: {source_path}")
         
         if not source_path.suffix.lower() == '.pdf':
             raise ValueError("Only PDF files are supported")
+        
+        # Validate PDF content by attempting to read it
+        try:
+            reader = PdfReader(str(source_path))
+            # Basic validation - check if we can access pages
+            _ = len(reader.pages)
+        except Exception as e:
+            raise ValueError(f"Invalid PDF file: {e}")
         
         # Copy to papers directory
         dest_path = self.papers_dir / source_path.name

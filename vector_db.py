@@ -33,6 +33,12 @@ class VectorDBManager:
             db_path: Path to ChromaDB persistence directory
             embedding_model: Name of the HuggingFace embedding model
             collection_name: Name of the ChromaDB collection
+            
+        Note:
+            This class modifies global LlamaIndex Settings for embedding model,
+            chunk size, and chunk overlap. If multiple instances with different
+            configurations are needed, consider using separate processes or 
+            managing settings manually.
         """
         self.db_path = Path(db_path)
         self.db_path.mkdir(exist_ok=True)
@@ -73,7 +79,13 @@ class VectorDBManager:
             
         Returns:
             VectorStoreIndex for querying
+            
+        Raises:
+            ValueError: If documents list is empty
         """
+        if not documents:
+            raise ValueError("Cannot index empty document list. Please provide at least one document.")
+        
         print(f"Indexing {len(documents)} documents...")
         
         # Create storage context
