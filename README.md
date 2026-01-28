@@ -2,16 +2,16 @@
 
 An intelligent research paper assistant powered by Retrieval-Augmented Generation (RAG) technology. Upload multiple research papers, ask questions, and get AI-powered answers with relevant context extraction.
 
-## 🚀 Features
+##  Features
 
-- **📄 PDF Upload**: Upload multiple research papers in PDF format
-- **🔍 Smart Retrieval**: Vector-based semantic search to find relevant sections
-- **🤖 AI-Powered Q&A**: Ask questions and get answers based on paper content
-- **📊 Comparison**: Compare methodologies, results, and findings across papers
-- **📝 Summarization**: Generate concise summaries of key points
-- **🛠️ Agent Tools**: LangChain agent for complex multi-step tasks
+- ** PDF Upload**: Upload multiple research papers in PDF format
+- ** Smart Retrieval**: Vector-based semantic search to find relevant sections
+- ** AI-Powered Q&A**: Ask questions and get answers based on paper content
+- ** Comparison**: Compare methodologies, results, and findings across papers
+- ** Summarization**: Generate concise summaries of key points
+- ** Agent Tools**: LangChain agent for complex multi-step tasks
 
-## 🏗️ Tech Stack
+##  Tech Stack
 
 - **LlamaIndex**: Document indexing and query engine
 - **ChromaDB**: Vector database for embeddings storage
@@ -19,12 +19,12 @@ An intelligent research paper assistant powered by Retrieval-Augmented Generatio
 - **LangChain**: Agent framework and tools
 - **PyPDF**: PDF text extraction
 
-## 📋 Requirements
+##  Requirements
 
 - Python 3.8+
 - 4GB+ RAM (8GB+ recommended for larger models)
 
-## 🔧 Installation
+##  Installation
 
 1. Clone the repository:
 ```bash
@@ -43,7 +43,7 @@ cp .env.example .env
 # Edit .env to customize model settings
 ```
 
-## 💻 Usage
+##  Usage
 
 ### Basic Usage
 
@@ -101,7 +101,7 @@ Run the example script for interactive usage:
 python example_usage.py
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 .
@@ -116,7 +116,7 @@ python example_usage.py
 └── README.md            # This file
 ```
 
-## 🔄 Workflow
+##  Workflow
 
 1. **Upload Papers**: Place PDF files in the system
 2. **Index Documents**: Extract text and create vector embeddings
@@ -125,7 +125,7 @@ python example_usage.py
 5. **Retrieve Context**: Vector similarity search finds relevant sections
 6. **Generate Answer**: LLM synthesizes answer from retrieved context
 
-## ⚙️ Configuration
+##  Configuration
 
 Edit `.env` file to customize:
 
@@ -155,7 +155,7 @@ You can use different Hugging Face models:
 - `google/flan-t5-large` (780M params, better quality)
 - `mistralai/Mistral-7B-Instruct-v0.1` (7B params, requires GPU)
 
-## 🎯 Example Use Cases
+##  Example Use Cases
 
 1. **Literature Review**: Quickly find relevant information across multiple papers
 2. **Methodology Comparison**: Compare approaches used in different studies
@@ -163,7 +163,7 @@ You can use different Hugging Face models:
 4. **Citation Finding**: Locate specific claims or findings
 5. **Paper Summarization**: Get quick overviews of lengthy papers
 
-## 🚀 Advanced Features
+##  Advanced Features
 
 ### Custom Retrieval Parameters
 
@@ -191,14 +191,14 @@ for tool in tools:
 assistant.clear_database()
 ```
 
-## 🔒 Privacy & Security
+##  Privacy & Security
 
 - All processing happens locally on your machine
 - No data is sent to external services (except model downloads)
 - Papers are stored locally in `./papers` directory
 - Vector database is stored locally in `./chroma_db` directory
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 **Issue: Out of memory errors**
 - Use smaller models (e.g., `google/flan-t5-small`)
@@ -215,7 +215,7 @@ assistant.clear_database()
 - Increase `similarity_top_k` for more context
 - Ensure papers are properly indexed
 
-## 📚 API Reference
+##  API Reference
 
 ### ResearchPaperAssistant
 
@@ -229,15 +229,15 @@ Main class for the assistant.
 - `clear_database()`: Clear all indexed papers
 - `get_available_tools()`: Get agent tools list
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
 
-## 📄 License
+##  License
 
 This project is open source and available under the MIT License.
 
-## 🙏 Acknowledgments
+##  Acknowledgments
 
 - LlamaIndex for the RAG framework
 - Hugging Face for models and transformers
