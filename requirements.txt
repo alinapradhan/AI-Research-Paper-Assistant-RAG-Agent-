@@ -1,0 +1,17 @@
+# Core RAG and LLM Libraries
+llama-index==0.9.48
+langchain==0.1.0
+chromadb==0.4.22
+
+# Hugging Face
+transformers==4.36.2
+torch==2.1.2
+sentence-transformers==2.3.1
+
+# Document Processing
+pypdf==4.0.1
+python-magic==0.4.27
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.3
