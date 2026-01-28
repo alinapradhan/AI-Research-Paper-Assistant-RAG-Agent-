@@ -4,12 +4,12 @@ An intelligent research paper assistant powered by Retrieval-Augmented Generatio
 
 ##  Features
 
-- ** PDF Upload**: Upload multiple research papers in PDF format
-- ** Smart Retrieval**: Vector-based semantic search to find relevant sections
-- ** AI-Powered Q&A**: Ask questions and get answers based on paper content
-- ** Comparison**: Compare methodologies, results, and findings across papers
-- ** Summarization**: Generate concise summaries of key points
-- ** Agent Tools**: LangChain agent for complex multi-step tasks
+- **PDF Upload**: Upload multiple research papers in PDF format
+- **Smart Retrieval**: Vector-based semantic search to find relevant sections
+- **AI-Powered Q&A**: Ask questions and get answers based on paper content
+- **Comparison**: Compare methodologies, results, and findings across papers
+- **Summarization**: Generate concise summaries of key points
+- **Agent Tools**: LangChain agent for complex multi-step tasks
 
 ##  Tech Stack
 
